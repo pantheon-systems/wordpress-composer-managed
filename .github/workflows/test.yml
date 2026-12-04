@@ -38,7 +38,9 @@ jobs:
       - uses: actions/checkout@1af3b93b6815bc44a9784bd300feb67ff0d1eeb3 # v6.0.0
 
       - name: Install Bats
-        uses: bats-core/bats-action@3566550e0f594451ac0f58fcbfdeca93aa29a45e # 3.0.1 2025-03-27T15:10:36Z
+        uses: bats-core/bats-action@3566550e0f594451ac0f58fcbfdeca93aa29a45e # 4.1.0
+        with:
+          github-token: ${{ github.token }}
         id: setup-bats
 
       - name: Wait for status artifacts
@@ -189,7 +191,9 @@ jobs:
       - uses: actions/checkout@1af3b93b6815bc44a9784bd300feb67ff0d1eeb3 # v6.0.0
 
       - name: Install Bats
-        uses: bats-core/bats-action@3566550e0f594451ac0f58fcbfdeca93aa29a45e # 3.0.1 2025-03-27T15:10:36Z
+        uses: bats-core/bats-action@3566550e0f594451ac0f58fcbfdeca93aa29a45e # 4.1.0
+        with:
+          github-token: ${{ github.token }}
         id: setup-bats
 
       - name: Wait for status artifacts
@@ -348,7 +352,9 @@ jobs:
       - uses: actions/checkout@1af3b93b6815bc44a9784bd300feb67ff0d1eeb3 # v6.0.0
 
       - name: Install Bats
-        uses: bats-core/bats-action@3566550e0f594451ac0f58fcbfdeca93aa29a45e # 3.0.1 2025-03-27T15:10:36Z
+        uses: bats-core/bats-action@3566550e0f594451ac0f58fcbfdeca93aa29a45e # 4.1.0
+        with:
+          github-token: ${{ github.token }}
         id: setup-bats
 
       - name: Wait for status artifacts
